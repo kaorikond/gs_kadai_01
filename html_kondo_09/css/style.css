@@ -1,0 +1,415 @@
+/* サイト全体の中身を中央に寄せるための共通設定 */
+.inner {
+    max-width: 1200px; /* デザイン上の最大幅 */
+    margin: 0 auto;    /* 左右の余白を自動にして中央に寄せる魔法 */
+    padding: 0 20px;   /* スマホで見るときに端がくっつかないための余白 */
+  }
+  
+  
+  /* ヘッダー全体を横並びにして端と端に寄せる */
+  #header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 0 50px; ←これを削除またはコメントアウト */
+    height: 120px;
+    
+  
+    max-width: 1200px; 
+    margin: 0 auto;    
+    width: 100%;       
+  }
+  
+  
+  /* メニューのリストを横並びにする */
+  .header-nav {
+    display: flex;
+    list-style: none; 
+  }
+  
+  /* メニューひとつひとつの設定 */
+  .header-nav li {
+    margin-left: 30px; 
+    font-size: 21px;   
+  }
+
+  /* メニューのリンク自体の装飾（アンダーライン）を消す */
+.header-nav a {
+    text-decoration: none; /* アンダーラインを消す魔法 */
+    color: #222222;        /* 文字の色を黒にする */
+  }
+  
+  /* マウスを乗せた時の色の変更 */
+  .header-nav a:hover {
+    color: #ffd61a;       
+  }
+
+.mainvisual{
+      /* 背景画像の設定 */
+  background-image: url("../img/mainbg.png"); /* 画像のファイル名を合わせてください */
+  background-size: cover;       /* 写真を隙間なく敷き詰める */
+  background-position: center;  /* 写真の真ん中を表示 */
+  height: 600px;                /* メインビジュアルの高さ（PDFの指示に合わせる） */
+  
+  /* 中の文字を真ん中に寄せる魔法 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* 文字の色や大きさを整える */
+.mainvisual-title {
+    color: #fff;             /* 文字を白にする */
+    font-size: 48px;         /* 大きな見出し */
+    font-weight: bold;       /* 太字 */
+    text-shadow: 0 0 10px rgba(0,0,0,0.5); /* 文字を見やすくするために影をつける */
+  }
+  
+  .mainvisual-subtitle {
+    color: #fff;
+    font-size: 24px;
+    margin-top: 20px;        /* タイトルとの間隔 */
+  }
+
+
+  /* セクション全体の余白 */
+.about {
+    padding: 0; /* 上下に80pxのゆとりを持たせる */
+    text-align: center; /* 文字を中央に */
+  }
+  
+  /* 共通の見出しスタイル */
+  .section-title {
+    font-size: 32px;
+    color: #ffd61a; /* チーズっぽい黄色（PDF指示の色） */
+    font-weight: bold;
+  }
+  
+  .section-subtitle {
+    font-size: 18px;
+    margin-bottom: 40px;
+  }
+  
+  /* 文章のスタイル */
+  .about-text {
+    line-height: 1.8; /* 行間を広くして読みやすくする */
+    margin-bottom: 20px;
+  }
+  
+  /* 画像を横に並べる場合 */
+  .about-img-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 5px; /* 画像同士のスキマ */
+    margin-top: 0;
+  }
+  
+  .about-img-wrapper img {
+    width: 20%; 
+    height: auto;
+  }
+  
+
+  .course {
+    padding: 60px ;
+    padding-bottom: 0;
+    text-align: center;
+    /* background-color: #fafafa;  ←ここにある場合は削除してください */
+  }
+  
+  .course .section-title {
+    color: #222222;
+    margin-bottom: 20px;
+  }
+
+  .course .section-subtitle {
+    margin-bottom: 60px; /* サブタイトルの下の隙間 */
+  }
+  
+  /* 【修正】各項目（画像とテキストのセット）の箱に背景色をつける */
+  .course-item {
+    display: flex;
+    align-items: stretch;
+    text-align: left;
+    background-color: #fafafa; /* ここでグレーを指定します */
+    margin: 0;
+  }
+  
+  /* （以下は変更なし） */
+  .item-reverse {
+    flex-direction: row-reverse;
+  }
+  
+  .course-img, .course-content {
+    width: 50%;
+  }
+  
+  .course-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .course-content {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+  
+  .course-content h3 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .course-content p {
+    line-height: 1.8;
+    font-size: 16px;
+  }
+  
+  
+  
+  
+  .news {
+    padding: 80px 0;
+    text-align: center;
+  }
+  
+  /* カードを包む箱 */
+  .news-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* カード同士の隙間 */
+    margin-bottom: 60px;
+  }
+  
+  /* 1つ1つのカード設定 */
+  .news-card {
+    width: 300px; /* PDF指示：300px */
+    text-align: left;
+    transition: transform 0.3s; /* hover時の動きを滑らかにする */
+  }
+  
+  /* PDF指示：マウスを乗せた時のアクション */
+  .news-card:hover {
+    transform: translateY(-10px); /* 少し上に浮き上がる */
+    cursor: pointer;
+  }
+  
+  .news-img img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .news-body {
+    padding: 20px 0;
+  }
+  
+  .news-date {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .news-text {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  /* Moreボタン（幅300px, 高さ60px, 文字18px） */
+  .btn {
+    display: inline-block;
+    width: 300px;
+    height: 60px;
+    line-height: 60px; /* 文字を上下中央に */
+    background-color: #ffd61a;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .btn:hover {
+    opacity: 0.8;
+  }
+
+  /* NEWSセクションの最後に、ACCESSとの隙間を作る */
+.news-more {
+    text-align: center;
+    margin-top: 40px;    /* ボタンの上の隙間 */
+    margin-bottom: 60px; /* ここがご希望の「下の60pxの隙間」です */
+  }
+  
+  
+
+/* --- ACCESSセクションのスタイル --- */
+.access {
+    padding: 80px 0;
+    text-align: center;
+    background-color: #fafafa;
+  }
+  
+  .access-map {
+    width: 100%;
+    margin: 40px 0;
+  }
+  
+  .access-map iframe {
+    display: block; /* 下の隙間を消す */
+  }
+  
+  .access-info {
+    max-width: 800px;
+    margin: 60px auto 0;
+    text-align: left;
+    padding: 0 20px; /* スマホで見やすくするための左右余白 */
+  }
+  
+  .info-row {
+    display: flex;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .info-row:first-child {
+    border-top: 1px solid #ddd; /* 一番上にも線を入れる */
+  }
+  
+  .info-row dt {
+    width: 150px;
+    font-weight: bold;
+  }
+  
+  .info-row dd {
+    flex: 1;
+  }
+  
+  
+  /* --- CONTACTセクションのスタイル --- */
+.contact {
+    padding: 80px 0;
+    text-align: center;
+  }
+  
+  /* タイトルを黒にする */
+  .contact .section-title {
+    color: #222222;
+  }
+  
+  .contact-text {
+    margin-bottom: 40px;
+    line-height: 1.8;
+  }
+  
+  .contact-form {
+    max-width: 640px; /* 240px + 400px の合計 */
+    margin: 0 auto;
+    text-align: left;
+    border-top: 1px solid #bfbfbf; /* 表の一番上の線 */
+  }
+  
+  .form-item {
+    display: flex;
+    margin-bottom: 0;             /* 隙間を詰めて線をつなげる */
+    border-bottom: 1px solid #bfbfbf; /* 項目ごとの区切り線 */
+    align-items: stretch;         /* 左右の箱の高さを揃える */
+  }
+  
+  .form-item label {
+    width: 240px;                 /* PDF指示：タイトル部分 240px */
+    padding: 20px;
+    background-color: #fafafa;    /* ラベル側に薄いグレーを敷く */
+    font-weight: bold;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;          /* 文字を上下中央に */
+  }
+  
+  /* 入力パーツを包む外枠を追加（HTMLに <div class="form-field"> を入れた場合） */
+  .form-field {
+    width: 400px;                 /* PDF指示：パーツ部分 400px */
+    padding: 8px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* 入力パーツ本体の共通設定 */
+  .form-item input[type="text"],
+  .form-item input[type="email"],
+  .form-item select,
+  .form-item textarea {
+    width: 100%;                  /* 親の400pxいっぱいに広げる */
+    padding: 8px;
+    border: 1px solid #bfbfbf;
+    border-radius: 0;             /* 表形式なので角丸は無しが綺麗 */
+    background-color: #fff;
+    box-sizing: border-box;
+  }
+  
+  .form-item textarea {
+    height: 150px;
+  }
+  
+  /* チェックボックスの塊 */
+  .checkbox-group {
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  /* チェックボックス横のラベルは表のスタイルを引き継がないようにする */
+  .checkbox-group label {
+    width: auto;
+    padding: 0;
+    background: none;
+    font-weight: normal;
+  }
+  
+  /* 1. ボタンを置く場所（親）の設定 */
+.form-btn {
+    text-align: center; /* これで中のボタンが真ん中に来ます */
+    margin: 60px 0;    /* 上下に隙間を作ります */
+  }
+  
+  /* 2. ボタン本体（自撮り）の設定 */
+  .btn {
+    display: inline-block;
+    width: 300px;
+    height: 60px;
+    line-height: 60px;
+    background-color: #ffd61a;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;        /* これで黒い線が消えます */
+    cursor: pointer;
+    appearance: none;    /* ブラウザ独自の装飾を無効化する（念のため） */
+    -webkit-appearance: none;
+  }
+  
+  .btn:hover {
+    opacity: 0.8;
+  }
+  
+  
+  
+
+  /* --- フッターのスタイル --- */
+#footer {
+    background-color: #707070; 
+    color: #ffffff;            /* 文字は白 */
+    text-align: center;        /* 文字を中央に */
+    padding: 30px 0;           /* 上下に適度な余白を作る */
+    font-size: 14px;
+  }
+  
+  .copyright {
+    margin: 0;
+  }
+  
